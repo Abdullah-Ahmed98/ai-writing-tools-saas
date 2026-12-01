@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+
+# Private areas — never indexed.
+Disallow: /admin
+Disallow: /dashboard
+Disallow: /login
+Disallow: /api/
+
+Sitemap: https://ai-writing-saas-ecru.vercel.app/sitemap.xml
